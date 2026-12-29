@@ -1,5 +1,6 @@
-# VisionUAV-Navigation 6.0.0 - Sidharth Mohan Nair
+# VisionUAV-Navigation 6.1.0 - Sidharth Mohan Nair
 # 2026-12-26: first version.
+# 2026-12-26: --save writes every photo's result to a CSV file, used by plot_results.py.
 """Make the results table of the README.
 
 Get the photos from https://github.com/OpenDroneMap/odm_data_aukerman, then:
@@ -10,6 +11,7 @@ stored in each photo. The GPS is used only for this check, never for the search.
 Every third photo was used to choose the settings, so only the others are the real test.
 """
 import argparse
+import csv
 import math
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -79,8 +81,8 @@ def test(path, same, public):
     a = locate(photo, same)
     seconds = time.perf_counter() - t
     b = locate(photo, public)
-    row = {"name": path.name, "seconds": seconds, "agree": a["agree"], "public_agree": b["agree"],
-           "same": error(same, a) if a["found"] else None, "public": error(public, b) if b["found"] else None}
+    row = {"name": path.name, "seconds": seconds, "agree": a["agree"], "public_agree": b["agree"], "public_reason": b["reason"],
+           "reason": a["reason"], "same": error(same, a) if a["found"] else None, "public": error(public, b) if b["found"] else None}
     if a["found"]:
         H, row["erased_agree"], _ = points.match(photo, *erase(same, a["H"], w, h), same.size)
         row["erased"] = H is not None
@@ -99,10 +101,21 @@ def report(title, rows):
     print(f"  public map: at most {max(r['public_agree'] for r in rows)} agreeing points")
 
 
+def save(path, rows):
+    names = ["set", "name", "agree", "reason", "same", "erased_agree", "public_agree", "public_reason"]
+    with open(path, "w", newline="") as f:
+        out = csv.writer(f, lineterminator="\n")
+        out.writerow(["set", "photo", "agree_same_flight", "answer_same_flight", "metres_from_gps",
+                      "agree_area_erased", "agree_public_map", "answer_public_map"])
+        for r in rows:
+            out.writerow([round(r[n], 1) if n == "same" and r[n] is not None else r.get(n, "") for n in names])
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("images")
     p.add_argument("--all", action="store_true", help="print every photo")
+    p.add_argument("--save", metavar="FILE.csv", help="write every photo's result to this file")
     p.add_argument("--part", choices=["both", "settings", "test"], default="both")
     a = p.parse_args()
     files = sorted(Path(a.images).glob("*.JPG"))
@@ -112,15 +125,19 @@ def main():
     same, public = Map(HERE / "map_same_flight.jpg"), Map(HERE / "map_public.jpg")
     parts = [("Photos used to choose the settings", files[::3], "settings"),
              ("Test photos", [f for i, f in enumerate(files) if i % 3], "test")]
+    everything = []
     for title, part, key in parts:
         if a.part not in ("both", key):
             continue
         with ThreadPoolExecutor(4) as pool:
             rows = list(pool.map(lambda f: test(f, same, public), part))
         report(title, rows)
+        everything += [{"set": key, **r} for r in rows]
         if a.all:
             for r in rows:
                 print("   ", {k: round(v, 1) if isinstance(v, float) else v for k, v in r.items()})
+    if a.save:
+        save(a.save, everything)
     print("\nOne photo alone, one core: %.2f s" % np.median([test(f, same, public)["seconds"] for f in files[:5]]))
 
 

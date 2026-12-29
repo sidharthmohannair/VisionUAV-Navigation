@@ -1,0 +1,78 @@
+set,photo,agree_same_flight,answer_same_flight,metres_from_gps,agree_area_erased,agree_public_map,answer_public_map
+settings,DSC00229.JPG,63,found,10.2,4,5,too few agreeing points
+settings,DSC00233.JPG,51,found,25.8,5,4,too few agreeing points
+settings,DSC00236.JPG,67,found,8.0,5,7,too few agreeing points
+settings,DSC00239.JPG,75,found,12.6,8,4,too few agreeing points
+settings,DSC00242.JPG,12,too few agreeing points,,,4,too few agreeing points
+settings,DSC00246.JPG,44,found,25.9,4,5,too few agreeing points
+settings,DSC00251.JPG,29,found,4.6,4,4,too few agreeing points
+settings,DSC00254.JPG,32,found,3.6,4,4,too few agreeing points
+settings,DSC00257.JPG,4,too few agreeing points,,,0,too few matches
+settings,DSC00260.JPG,62,found,2.4,7,5,too few agreeing points
+settings,DSC00264.JPG,21,found,5.5,0,4,too few agreeing points
+settings,DSC00268.JPG,48,found,13.8,5,4,too few agreeing points
+settings,DSC00271.JPG,12,too few agreeing points,,,4,too few agreeing points
+settings,DSC00274.JPG,60,found,4.1,6,5,too few agreeing points
+settings,DSC00277.JPG,66,found,3.6,5,4,too few agreeing points
+settings,DSC00280.JPG,25,found,6.9,4,4,too few agreeing points
+settings,DSC00283.JPG,39,found,15.8,0,4,too few agreeing points
+settings,DSC00286.JPG,38,found,9.0,4,4,too few agreeing points
+settings,DSC00289.JPG,59,found,2.6,6,8,too few agreeing points
+settings,DSC00292.JPG,14,too few agreeing points,,,4,too few agreeing points
+settings,DSC00295.JPG,37,found,1.5,4,4,too few agreeing points
+settings,DSC00298.JPG,46,found,4.2,5,4,too few agreeing points
+settings,DSC00301.JPG,4,too few agreeing points,,,4,too few agreeing points
+settings,DSC00304.JPG,62,found,3.7,4,4,too few agreeing points
+settings,DSC00307.JPG,14,too few agreeing points,,,0,too few matches
+settings,DSC00310.JPG,51,found,4.2,5,4,too few agreeing points
+test,DSC00230.JPG,33,found area has a wrong shape,,,4,too few agreeing points
+test,DSC00232.JPG,58,found area has a wrong shape,,,4,too few agreeing points
+test,DSC00234.JPG,46,found,6.5,5,5,too few agreeing points
+test,DSC00235.JPG,82,found,3.6,5,5,too few agreeing points
+test,DSC00237.JPG,72,found,4.4,7,5,too few agreeing points
+test,DSC00238.JPG,70,found,6.6,4,4,too few agreeing points
+test,DSC00240.JPG,54,found,2.5,5,0,too few matches
+test,DSC00241.JPG,6,too few agreeing points,,,4,too few agreeing points
+test,DSC00243.JPG,23,found,17.3,4,4,too few agreeing points
+test,DSC00244.JPG,28,found,6.8,4,4,too few agreeing points
+test,DSC00247.JPG,76,found,4.1,6,8,too few agreeing points
+test,DSC00249.JPG,13,too few agreeing points,,,4,too few agreeing points
+test,DSC00252.JPG,70,found,2.7,5,4,too few agreeing points
+test,DSC00253.JPG,55,found,4.2,5,5,too few agreeing points
+test,DSC00255.JPG,38,found,2.5,4,0,too few matches
+test,DSC00256.JPG,9,too few agreeing points,,,0,too few matches
+test,DSC00258.JPG,5,too few agreeing points,,,4,too few agreeing points
+test,DSC00259.JPG,35,found,7.3,4,4,too few agreeing points
+test,DSC00261.JPG,85,found,4.3,5,8,too few agreeing points
+test,DSC00263.JPG,37,found,2.3,4,0,too few matches
+test,DSC00265.JPG,41,found,3.1,4,4,too few agreeing points
+test,DSC00267.JPG,62,found,4.6,6,5,too few agreeing points
+test,DSC00269.JPG,29,found,19.8,0,4,too few agreeing points
+test,DSC00270.JPG,4,too few agreeing points,,,4,too few agreeing points
+test,DSC00272.JPG,62,found,20.6,4,4,too few agreeing points
+test,DSC00273.JPG,61,found,19.7,4,5,too few agreeing points
+test,DSC00275.JPG,65,found,4.1,5,9,too few agreeing points
+test,DSC00276.JPG,79,found,13.7,4,7,too few agreeing points
+test,DSC00278.JPG,107,found,16.1,6,4,too few agreeing points
+test,DSC00279.JPG,97,found,9.9,4,4,too few agreeing points
+test,DSC00281.JPG,25,found,7.1,5,5,too few agreeing points
+test,DSC00282.JPG,5,too few agreeing points,,,0,too few matches
+test,DSC00284.JPG,4,too few agreeing points,,,4,too few agreeing points
+test,DSC00285.JPG,8,too few agreeing points,,,4,too few agreeing points
+test,DSC00287.JPG,45,found,5.6,4,4,too few agreeing points
+test,DSC00288.JPG,69,found,2.4,6,7,too few agreeing points
+test,DSC00290.JPG,37,found,6.7,5,4,too few agreeing points
+test,DSC00291.JPG,43,found,3.9,4,5,too few agreeing points
+test,DSC00293.JPG,10,too few agreeing points,,,0,too few matches
+test,DSC00294.JPG,7,too few agreeing points,,,0,too few matches
+test,DSC00296.JPG,59,found,2.3,4,4,too few agreeing points
+test,DSC00297.JPG,75,found,5.7,6,7,too few agreeing points
+test,DSC00299.JPG,12,too few agreeing points,,,0,too few matches
+test,DSC00300.JPG,8,too few agreeing points,,,0,too few matches
+test,DSC00302.JPG,7,too few agreeing points,,,0,too few matches
+test,DSC00303.JPG,32,found,3.9,4,0,matches do not agree
+test,DSC00305.JPG,72,found,3.9,4,8,too few agreeing points
+test,DSC00306.JPG,20,found,4.6,5,0,too few matches
+test,DSC00308.JPG,32,found,5.2,4,0,matches do not agree
+test,DSC00309.JPG,42,found,3.2,4,4,too few agreeing points
+test,DSC00311.JPG,87,found,3.8,4,7,too few agreeing points

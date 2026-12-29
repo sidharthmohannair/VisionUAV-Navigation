@@ -2,5 +2,7 @@ opencv-python>=4.5
 numpy
 # only for benchmark.py
 pillow
+# only for plot_results.py
+matplotlib
 # only for test_locate.py
 pytest
